@@ -24,7 +24,7 @@ flowchart TB
   end
 
   EMR[EMR / clinical system]
-  CCIS[CCIS]
+  ANA[Case and Cohort analytics]
   IDP[Identity provider]
 
   P --> AD
@@ -41,7 +41,7 @@ flowchart TB
   ORCH --> EVENT
   EVENT <--> EMR
   EMR --> API
-  EMR --> CCIS
+  EMR --> ANA
 ```
 
 ## Responsibility boundaries
@@ -71,9 +71,9 @@ CIP owns:
 
 CIP does not silently convert a response into a verified EMR observation.
 
-### CCIS
+### Analytics apps (Case, Cohort)
 
-CCIS consumes clinical context through the EMR's established context-export boundary. It should not need to know which channel collected a value. CIP may optionally expose interaction status events for workflow visibility, but it is not the owner of CCIS clinical intelligence execution.
+The Case and Cohort apps consume clinical context through the EMR's established de-identified feed. They should not need to know which channel collected a value. CIP may optionally expose interaction status events for workflow visibility, but it does not own analytics execution.
 
 ## Logical modules
 

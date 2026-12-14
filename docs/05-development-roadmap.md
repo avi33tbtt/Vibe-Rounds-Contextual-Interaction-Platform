@@ -8,11 +8,11 @@ Build the platform in deliberate, testable increments. Start as a modular monoli
 - [x] Product vision and responsibility boundaries.
 - [x] Initial architecture and domain model.
 - [x] Draft JSON Schemas and synthetic workflow example.
-- [ ] Agree stable identifier and versioning conventions with EMR Enhancer.
+- [ ] Agree stable identifier and versioning conventions with the EMR and VCF (programme hub row W118, S29.01).
 - [ ] Agree context and pathway requirement payloads.
 - [ ] Define threat model and data classification.
 
-**Exit criterion:** the four-repository boundaries and initial contracts are reviewed and documented.
+**Exit criterion:** the repository boundaries in the programme repo map and initial contracts are reviewed and documented.
 
 ## Phase 1 — Core domain and task lifecycle
 

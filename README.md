@@ -11,12 +11,17 @@ This repository is an initial architecture and implementation scaffold. It is **
 
 ## Position in the Vibe Rounds ecosystem
 
-| Repository / product | Primary responsibility |
+| Repository | Primary responsibility |
 |---|---|
-| Vibe Rounds | Clinical knowledge creation and learning |
-| Vibe Rounds EMR Enhancer | Contextual elements, patient records, observations, pathways, clinical workflows |
-| Vibe Rounds CCIS | Contextual clinical intelligence execution and analytics |
-| **Vibe Rounds CIP (this repository)** | Human/AI interaction, contextual data acquisition, collection tasks, and channel connectors |
+| [EMR](https://github.com/avi33tbtt/Vibe-Rounds---EMR) | System of record; hosts the programme plan and tracker |
+| [VCF](https://github.com/avi33tbtt/VibeRounds-Context-Forms---VCF) | Context forms; authors forms, pathways and rules |
+| [VCC](https://github.com/avi33tbtt/VibeRounds-Clinical-Connectome-VCC-FHIR) | Knowledge and signals |
+| [Case](https://github.com/avi33tbtt/VibeRounds-Case-Based-Clinical-Analytics-App) and [Cohort](https://github.com/avi33tbtt/VibeRounds-Clinical-Analytics-App) | Case and cohort analytics |
+| [Marketplace](https://github.com/avi33tbtt/Vibe-Rounds---Marketplace) | Shared, reviewed knowledge content and packages |
+| **CIP (this repository)** | Human/AI interaction, contextual data acquisition, collection tasks, and channel connectors |
+| [PHR](https://github.com/avi33tbtt/Vibe-Rounds---PHR) | Separate patient app (not started) |
+
+`Vibe-Rounds---CCIS`, `Vibe-Rounds---Clinical-Intelligence-Studio` and `Vibe-Rounds---EMR-Enhancer-App` are legacy or upstream and read only (programme decision D-26a). The repo map and the three flows (intelligence, execution, app to app) are in the programme hub: [`MASTER_PLAN.md`](https://github.com/avi33tbtt/Vibe-Rounds---EMR/blob/main/program/MASTER_PLAN.md). CIP work is stage S29, rows W118 to W125 in the hub tracker ([`tracker/S29.md`](https://github.com/avi33tbtt/Vibe-Rounds---EMR/blob/main/program/tracker/S29.md)); this repository's own roadmap stays in `docs/05-development-roadmap.md`.
 
 CIP should remain independently deployable and should be able to integrate with other EMRs through documented, versioned contracts.
 
@@ -40,7 +45,7 @@ CIP should remain independently deployable and should be able to integrate with 
 - **API-first and contract-first.** Use versioned schemas and documented integration boundaries.
 - **Synthetic data by default.** Development and demos must not require real patient data.
 - **Auditable lifecycle.** Requests, responses, corrections, retries, and state transitions must be traceable.
-- **Minimal coupling.** Integrate with the EMR and CCIS through contracts, not shared database tables.
+- **Minimal coupling.** Integrate with the EMR, Marketplace packages and the analytics apps through contracts, not shared database tables.
 
 ## Repository map
 
